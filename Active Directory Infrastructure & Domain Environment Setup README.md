@@ -8,19 +8,10 @@
 ![Networking](https://img.shields.io/badge/Focus-Network_Infrastructure-6A5ACD)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
----
-
 ## 1. Project Overview
 
 This project involves building a virtualized Active Directory environment for a fictional medium-sized company, **Northstar Solutions LLC**.
-
 Using Oracle VirtualBox and Windows Server 2025, I established a domain-based network infrastructure to support centralized identity management, authentication, DNS, DHCP, and file sharing.
-
-The environment consists of a Domain Controller (DC01), a Windows 11 client (WC01), and a dedicated File Server (NSFS01).
-
-I configured Active Directory Domain Services (AD DS), established a new domain, configured static IP addressing, deployed DNS and DHCP services, joined client and server machines to the domain, and implemented Group Policy to automatically map departmental network drives.
-
-This environment serves as the foundation for additional IAM and Active Directory administration projects.
 
 ## 2. Objectives
 
